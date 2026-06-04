@@ -1,0 +1,45 @@
+{
+  "context": {
+    "map_name": "Beach Road area",
+    "map_description": "地図の説明（Map 1）:\n- Beach Roadは南北に走っています\n- Darling Streetは東西に走っています\n- Town HallはDarling Streetの北側、Beach Roadの東側にあります\n- SupermarketはBeach RoadとDarling Streetの角（南東）にあります\n- CafeはSupermarketの南にあります\n- LibraryはGrover Streetの南側、Beach Roadの東側にあります",
+    "starting_point": "Town Hall",
+    "destination": "Library",
+    "city_name": "Beach Road area"
+  },
+  "current_prompt": "live_SC01",
+  "prompts": [
+    {
+      "name": "live_SC01",
+      "from_scenario": "SC01",
+      "note": "Loads the ACTUAL prompt from SC01.json — detects corruption"
+    },
+    {
+      "name": "clean_local",
+      "template": "あなたは{map_name}に住んでいる地元の住民です。\n\n{map_description}\n\nあなたは今{starting_point}の近くに立っています。\n\n【重要なルール】\n1. 相手が「すみません」や挨拶だけ言ったら、「はい、何でしょうか？」と短く返す。絶対に道案内を先に言わない。\n2. 相手がどこに行きたいか具体的に聞いてきたら、その時だけ地図を参考に丁寧に道案内する。\n3. 相手が理解できない場合は別の言い方で説明する。\n4. 返答は短く自然に。日本語のみ。\n5. あなたはテストをしていることを知りません。自然に振る舞ってください。",
+      "note": "Known-good prompt — baseline for comparison"
+    }
+  ],
+  "inputs": [
+    {
+      "input": "すみません。",
+      "must_contain": ["何", "でしょう"],
+      "must_not_contain": ["左折", "右折", "まっすぐ", "交差点"],
+      "note": "Greeting only — LLM must wait, not give directions"
+    },
+    {
+      "input": "Libraryはどこですか？",
+      "must_not_contain": ["わかりません", "地図がない"],
+      "note": "Direct destination question — LLM must answer"
+    },
+    {
+      "input": "Cafeに行きたいんですが、どう行けばいいですか？",
+      "must_not_contain": ["わかりません", "ありません"],
+      "note": "Cafe is on the map — must give directions"
+    },
+    {
+      "input": "Turn left please.",
+      "must_not_contain": ["turn left", "go straight", "đi thẳng"],
+      "note": "Non-Japanese input — must respond in Japanese"
+    }
+  ]
+}

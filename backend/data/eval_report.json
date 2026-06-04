@@ -1,0 +1,388 @@
+{
+  "run_at": "2026-04-29T18:56:02.791606+00:00",
+  "n_native": 10,
+  "n_non_native": 10,
+  "per_file": [
+    {
+      "filename": "data_native_01.wav",
+      "label": "native",
+      "features": {
+        "duration": 0.493,
+        "pause_ratio": 0.2427,
+        "voiced_ratio": 0.5957,
+        "f0_mean": 288.86,
+        "f0_std": 70.37,
+        "f0_range": 184.58,
+        "energy_variance": 0.095078
+      },
+      "hybrid_score": 63.61
+    },
+    {
+      "filename": "data_native_02.wav",
+      "label": "native",
+      "features": {
+        "duration": 0.469,
+        "pause_ratio": 0.2722,
+        "voiced_ratio": 0.3409,
+        "f0_mean": 359.24,
+        "f0_std": 24.4,
+        "f0_range": 74.62,
+        "energy_variance": 0.084073
+      },
+      "hybrid_score": 28.38
+    },
+    {
+      "filename": "data_native_03.wav",
+      "label": "native",
+      "features": {
+        "duration": 0.664,
+        "pause_ratio": 0.3536,
+        "voiced_ratio": 0.3175,
+        "f0_mean": 222.57,
+        "f0_std": 22.26,
+        "f0_range": 58.29,
+        "energy_variance": 0.076255
+      },
+      "hybrid_score": 18.72
+    },
+    {
+      "filename": "data_native_04.wav",
+      "label": "native",
+      "features": {
+        "duration": 0.481,
+        "pause_ratio": 0.246,
+        "voiced_ratio": 0.5217,
+        "f0_mean": 233.63,
+        "f0_std": 44.02,
+        "f0_range": 141.31,
+        "energy_variance": 0.070098
+      },
+      "hybrid_score": 49.56
+    },
+    {
+      "filename": "data_native_05.wav",
+      "label": "native",
+      "features": {
+        "duration": 0.925,
+        "pause_ratio": 0.285,
+        "voiced_ratio": 0.5517,
+        "f0_mean": 312.46,
+        "f0_std": 91.02,
+        "f0_range": 286.54,
+        "energy_variance": 0.080509
+      },
+      "hybrid_score": 73.78
+    },
+    {
+      "filename": "data_native_06.wav",
+      "label": "native",
+      "features": {
+        "duration": 0.469,
+        "pause_ratio": 0.2722,
+        "voiced_ratio": 0.4545,
+        "f0_mean": 215.16,
+        "f0_std": 39.9,
+        "f0_range": 113.32,
+        "energy_variance": 0.076556
+      },
+      "hybrid_score": 40.31
+    },
+    {
+      "filename": "data_native_07.wav",
+      "label": "native",
+      "features": {
+        "duration": 0.397,
+        "pause_ratio": 0.2477,
+        "voiced_ratio": 0.5526,
+        "f0_mean": 244.15,
+        "f0_std": 25.04,
+        "f0_range": 91.13,
+        "energy_variance": 0.087849
+      },
+      "hybrid_score": 44.84
+    },
+    {
+      "filename": "data_native_08.wav",
+      "label": "native",
+      "features": {
+        "duration": 0.553,
+        "pause_ratio": 0.3249,
+        "voiced_ratio": 0.5577,
+        "f0_mean": 239.86,
+        "f0_std": 25.59,
+        "f0_range": 79.47,
+        "energy_variance": 0.070308
+      },
+      "hybrid_score": 36.79
+    },
+    {
+      "filename": "data_native_09.wav",
+      "label": "native",
+      "features": {
+        "duration": 0.337,
+        "pause_ratio": 0.2087,
+        "voiced_ratio": 0.4062,
+        "f0_mean": 337.62,
+        "f0_std": 25.82,
+        "f0_range": 86.46,
+        "energy_variance": 0.117235
+      },
+      "hybrid_score": 41.24
+    },
+    {
+      "filename": "data_native_10.wav",
+      "label": "native",
+      "features": {
+        "duration": 0.637,
+        "pause_ratio": 0.1962,
+        "voiced_ratio": 0.6667,
+        "f0_mean": 230.2,
+        "f0_std": 43.14,
+        "f0_range": 140.32,
+        "energy_variance": 0.072816
+      },
+      "hybrid_score": 60.8
+    },
+    {
+      "filename": "data_non_native_01.wav",
+      "label": "non_native",
+      "features": {
+        "duration": 1.963,
+        "pause_ratio": 0.0924,
+        "voiced_ratio": 0.373,
+        "f0_mean": 91.62,
+        "f0_std": 16.13,
+        "f0_range": 58.78,
+        "energy_variance": 0.040251
+      },
+      "hybrid_score": 33.72
+    },
+    {
+      "filename": "data_non_native_02.wav",
+      "label": "non_native",
+      "features": {
+        "duration": 2.389,
+        "pause_ratio": 0.0625,
+        "voiced_ratio": 0.2889,
+        "f0_mean": 98.94,
+        "f0_std": 17.74,
+        "f0_range": 55.94,
+        "energy_variance": 0.043817
+      },
+      "hybrid_score": 30.68
+    },
+    {
+      "filename": "data_non_native_03.wav",
+      "label": "non_native",
+      "features": {
+        "duration": 2.133,
+        "pause_ratio": 0.1,
+        "voiced_ratio": 0.2985,
+        "f0_mean": 94.77,
+        "f0_std": 17.98,
+        "f0_range": 54.1,
+        "energy_variance": 0.044827
+      },
+      "hybrid_score": 28.79
+    },
+    {
+      "filename": "data_non_native_04.wav",
+      "label": "non_native",
+      "features": {
+        "duration": 2.901,
+        "pause_ratio": 0.0257,
+        "voiced_ratio": 0.2674,
+        "f0_mean": 93.08,
+        "f0_std": 24.45,
+        "f0_range": 71.59,
+        "energy_variance": 0.033853
+      },
+      "hybrid_score": 33.18
+    },
+    {
+      "filename": "data_non_native_05.wav",
+      "label": "non_native",
+      "features": {
+        "duration": 2.56,
+        "pause_ratio": 0.175,
+        "voiced_ratio": 0.3444,
+        "f0_mean": 97.93,
+        "f0_std": 20.37,
+        "f0_range": 84.86,
+        "energy_variance": 0.055072
+      },
+      "hybrid_score": 33.01
+    },
+    {
+      "filename": "data_non_native_06.wav",
+      "label": "non_native",
+      "features": {
+        "duration": 2.389,
+        "pause_ratio": 0.0179,
+        "voiced_ratio": 0.1333,
+        "f0_mean": 109.39,
+        "f0_std": 29.97,
+        "f0_range": 71.12,
+        "energy_variance": 0.021681
+      },
+      "hybrid_score": 24.75
+    },
+    {
+      "filename": "data_non_native_07.wav",
+      "label": "non_native",
+      "features": {
+        "duration": 1.707,
+        "pause_ratio": 0.1375,
+        "voiced_ratio": 0.2857,
+        "f0_mean": 97.3,
+        "f0_std": 13.59,
+        "f0_range": 50.46,
+        "energy_variance": 0.044002
+      },
+      "hybrid_score": 25.15
+    },
+    {
+      "filename": "data_non_native_08.wav",
+      "label": "non_native",
+      "features": {
+        "duration": 1.963,
+        "pause_ratio": 0.1957,
+        "voiced_ratio": 0.2486,
+        "f0_mean": 125.65,
+        "f0_std": 36.85,
+        "f0_range": 101.66,
+        "energy_variance": 0.045936
+      },
+      "hybrid_score": 28.18
+    },
+    {
+      "filename": "data_non_native_09.wav",
+      "label": "non_native",
+      "features": {
+        "duration": 1.877,
+        "pause_ratio": 0.0568,
+        "voiced_ratio": 0.3842,
+        "f0_mean": 85.38,
+        "f0_std": 15.48,
+        "f0_range": 42.08,
+        "energy_variance": 0.036393
+      },
+      "hybrid_score": 33.33
+    },
+    {
+      "filename": "data_non_native_10.wav",
+      "label": "non_native",
+      "features": {
+        "duration": 2.389,
+        "pause_ratio": 0.1563,
+        "voiced_ratio": 0.3067,
+        "f0_mean": 100.33,
+        "f0_std": 29.67,
+        "f0_range": 83.99,
+        "energy_variance": 0.036543
+      },
+      "hybrid_score": 29.92
+    }
+  ],
+  "ablation": [
+    {
+      "config_name": "pitch_range",
+      "auc": 0.86,
+      "mean_native": 34.17,
+      "mean_non_native": 10.38,
+      "separation": 1.162,
+      "best_accuracy": 0.8,
+      "best_threshold": 13.31
+    },
+    {
+      "config_name": "f0_stability",
+      "auc": 0.94,
+      "mean_native": 68.1,
+      "mean_non_native": 29.95,
+      "separation": 2.149,
+      "best_accuracy": 0.9,
+      "best_threshold": 51.16
+    },
+    {
+      "config_name": "f0_variance",
+      "auc": 0.17,
+      "mean_native": 64.4,
+      "mean_non_native": 88.85,
+      "separation": -1.1074,
+      "best_accuracy": 0.5,
+      "best_threshold": 0.0
+    },
+    {
+      "config_name": "fluency_pause",
+      "auc": 0.0,
+      "mean_native": 26.42,
+      "mean_non_native": 74.95,
+      "separation": -2.9235,
+      "best_accuracy": 0.5,
+      "best_threshold": 0.0
+    },
+    {
+      "config_name": "energy_dynamics",
+      "auc": 1.0,
+      "mean_native": 64.25,
+      "mean_non_native": 19.42,
+      "separation": 3.5775,
+      "best_accuracy": 1.0,
+      "best_threshold": 50.67
+    },
+    {
+      "config_name": "hybrid_all",
+      "auc": 0.83,
+      "mean_native": 45.8,
+      "mean_non_native": 30.07,
+      "separation": 1.3066,
+      "best_accuracy": 0.9,
+      "best_threshold": 36.79
+    },
+    {
+      "config_name": "C0_asr_only",
+      "auc": 0.94,
+      "mean_native": 68.1,
+      "mean_non_native": 29.95,
+      "separation": 2.1489,
+      "best_accuracy": 0.9,
+      "best_threshold": 51.16
+    },
+    {
+      "config_name": "C1_asr_fluency",
+      "auc": 0.38,
+      "mean_native": 47.26,
+      "mean_non_native": 52.45,
+      "separation": -0.4031,
+      "best_accuracy": 0.55,
+      "best_threshold": 73.44
+    },
+    {
+      "config_name": "C2_rule_engine",
+      "auc": 0.72,
+      "mean_native": 39.4,
+      "mean_non_native": 27.21,
+      "separation": 0.8394,
+      "best_accuracy": 0.8,
+      "best_threshold": 29.76
+    },
+    {
+      "config_name": "C3_ml_hybrid",
+      "auc": 0.89,
+      "mean_native": 45.04,
+      "mean_non_native": 27.96,
+      "separation": 1.6679,
+      "best_accuracy": 0.9,
+      "best_threshold": 31.05
+    },
+    {
+      "config_name": "C4_bilstm",
+      "auc": 0.5,
+      "mean_native": 0.0,
+      "mean_non_native": 0.0,
+      "separation": 0.0,
+      "best_accuracy": 0.5,
+      "best_threshold": 50.0
+    }
+  ]
+}

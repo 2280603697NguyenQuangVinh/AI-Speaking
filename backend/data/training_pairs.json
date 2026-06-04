@@ -1,0 +1,1154 @@
+[
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_11.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_11.wav",
+    "sentence_id": 1,
+    "sentence_text": "水を飲みます",
+    "sentence_level": "N5",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_12.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_12.wav",
+    "sentence_id": 6,
+    "sentence_text": "駅はどこですか",
+    "sentence_level": "N5",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_13.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_13.wav",
+    "sentence_id": 10,
+    "sentence_text": "東京に行きたいです",
+    "sentence_level": "N5",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_14.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_14.wav",
+    "sentence_id": 14,
+    "sentence_text": "電車が遅れているので遅刻しそうです",
+    "sentence_level": "N4",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_15.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_15.wav",
+    "sentence_id": 18,
+    "sentence_text": "最近日本語の勉強が楽しくなってきました",
+    "sentence_level": "N3",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_21.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_21.wav",
+    "sentence_id": 2,
+    "sentence_text": "日本語が好きです",
+    "sentence_level": "N5",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_22.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_22.wav",
+    "sentence_id": 7,
+    "sentence_text": "駅はあそこです",
+    "sentence_level": "N5",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_23.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_23.wav",
+    "sentence_id": 11,
+    "sentence_text": "友達と映画を見ました",
+    "sentence_level": "N5",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_24.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_24.wav",
+    "sentence_id": 15,
+    "sentence_text": "日本に来てから日本語が上手になりました",
+    "sentence_level": "N4",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_25.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_25.wav",
+    "sentence_id": 19,
+    "sentence_text": "環境問題について真剣に考える必要があります",
+    "sentence_level": "N3",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_31.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_31.wav",
+    "sentence_id": 3,
+    "sentence_text": "今日は学校に行きます",
+    "sentence_level": "N5",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_32.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_32.wav",
+    "sentence_id": 8,
+    "sentence_text": "日本語が話せますか",
+    "sentence_level": "N5",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_33.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_33.wav",
+    "sentence_id": 12,
+    "sentence_text": "毎朝コーヒーを飲みます",
+    "sentence_level": "N5",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_34.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_34.wav",
+    "sentence_id": 16,
+    "sentence_text": "もう少しゆっくり話していただけますか",
+    "sentence_level": "N4",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_35.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_35.wav",
+    "sentence_id": 20,
+    "sentence_text": "慣れるまでは難しいかもしれませんが頑張ります",
+    "sentence_level": "N3",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_41.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_41.wav",
+    "sentence_id": 4,
+    "sentence_text": "これは何ですか",
+    "sentence_level": "N5",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_42.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_42.wav",
+    "sentence_id": 9,
+    "sentence_text": "日本語が少し話せます",
+    "sentence_level": "N5",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_43.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_43.wav",
+    "sentence_id": 13,
+    "sentence_text": "日本語を毎日勉強しています",
+    "sentence_level": "N5",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_44.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_44.wav",
+    "sentence_id": 17,
+    "sentence_text": "駅までどうやって行けばいいですか",
+    "sentence_level": "N4",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N3/N3-PHAT/N3_Phát_51.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_51.wav",
+    "sentence_id": 5,
+    "sentence_text": "ありがとうございます",
+    "sentence_level": "N5",
+    "learner_name": "Phát",
+    "learner_jlpt": "N3"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_11.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_11.wav",
+    "sentence_id": 1,
+    "sentence_text": "水を飲みます",
+    "sentence_level": "N5",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_12.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_12.wav",
+    "sentence_id": 6,
+    "sentence_text": "駅はどこですか",
+    "sentence_level": "N5",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_13.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_13.wav",
+    "sentence_id": 10,
+    "sentence_text": "東京に行きたいです",
+    "sentence_level": "N5",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_14.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_14.wav",
+    "sentence_id": 14,
+    "sentence_text": "電車が遅れているので遅刻しそうです",
+    "sentence_level": "N4",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_15.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_15.wav",
+    "sentence_id": 18,
+    "sentence_text": "最近日本語の勉強が楽しくなってきました",
+    "sentence_level": "N3",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_21.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_21.wav",
+    "sentence_id": 2,
+    "sentence_text": "日本語が好きです",
+    "sentence_level": "N5",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_22.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_22.wav",
+    "sentence_id": 7,
+    "sentence_text": "駅はあそこです",
+    "sentence_level": "N5",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_23.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_23.wav",
+    "sentence_id": 11,
+    "sentence_text": "友達と映画を見ました",
+    "sentence_level": "N5",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_24.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_24.wav",
+    "sentence_id": 15,
+    "sentence_text": "日本に来てから日本語が上手になりました",
+    "sentence_level": "N4",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_25.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_25.wav",
+    "sentence_id": 19,
+    "sentence_text": "環境問題について真剣に考える必要があります",
+    "sentence_level": "N3",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_31.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_31.wav",
+    "sentence_id": 3,
+    "sentence_text": "今日は学校に行きます",
+    "sentence_level": "N5",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_32.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_32.wav",
+    "sentence_id": 8,
+    "sentence_text": "日本語が話せますか",
+    "sentence_level": "N5",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_33.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_33.wav",
+    "sentence_id": 12,
+    "sentence_text": "毎朝コーヒーを飲みます",
+    "sentence_level": "N5",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_34.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_34.wav",
+    "sentence_id": 16,
+    "sentence_text": "もう少しゆっくり話していただけますか",
+    "sentence_level": "N4",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_35.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_35.wav",
+    "sentence_id": 20,
+    "sentence_text": "慣れるまでは難しいかもしれませんが頑張ります",
+    "sentence_level": "N3",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_41.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_41.wav",
+    "sentence_id": 4,
+    "sentence_text": "これは何ですか",
+    "sentence_level": "N5",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_42.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_42.wav",
+    "sentence_id": 9,
+    "sentence_text": "日本語が少し話せます",
+    "sentence_level": "N5",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_43.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_43.wav",
+    "sentence_id": 13,
+    "sentence_text": "日本語を毎日勉強しています",
+    "sentence_level": "N5",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/DUYEN-N4/N4_Duyên_44.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_44.wav",
+    "sentence_id": 17,
+    "sentence_text": "駅までどうやって行けばいいですか",
+    "sentence_level": "N4",
+    "learner_name": "Duyên",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/PHUC-N4/N4_Phuc_11.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_11.wav",
+    "sentence_id": 1,
+    "sentence_text": "水を飲みます",
+    "sentence_level": "N5",
+    "learner_name": "Phuc",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/PHUC-N4/N4_Phuc_13.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_13.wav",
+    "sentence_id": 10,
+    "sentence_text": "東京に行きたいです",
+    "sentence_level": "N5",
+    "learner_name": "Phuc",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/PHUC-N4/N4_Phuc_14.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_14.wav",
+    "sentence_id": 14,
+    "sentence_text": "電車が遅れているので遅刻しそうです",
+    "sentence_level": "N4",
+    "learner_name": "Phuc",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/PHUC-N4/N4_Phuc_15.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_15.wav",
+    "sentence_id": 18,
+    "sentence_text": "最近日本語の勉強が楽しくなってきました",
+    "sentence_level": "N3",
+    "learner_name": "Phuc",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/PHUC-N4/N4_Phuc_22.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_22.wav",
+    "sentence_id": 7,
+    "sentence_text": "駅はあそこです",
+    "sentence_level": "N5",
+    "learner_name": "Phuc",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/PHUC-N4/N4_Phuc_23.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_23.wav",
+    "sentence_id": 11,
+    "sentence_text": "友達と映画を見ました",
+    "sentence_level": "N5",
+    "learner_name": "Phuc",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/PHUC-N4/N4_Phuc_25.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_25.wav",
+    "sentence_id": 19,
+    "sentence_text": "環境問題について真剣に考える必要があります",
+    "sentence_level": "N3",
+    "learner_name": "Phuc",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/PHUC-N4/N4_Phuc_41.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_41.wav",
+    "sentence_id": 4,
+    "sentence_text": "これは何ですか",
+    "sentence_level": "N5",
+    "learner_name": "Phuc",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/PHUC-N4/N4_Phuc_42.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_42.wav",
+    "sentence_id": 9,
+    "sentence_text": "日本語が少し話せます",
+    "sentence_level": "N5",
+    "learner_name": "Phuc",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/PHUC-N4/N4_Phuc_43.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_43.wav",
+    "sentence_id": 13,
+    "sentence_text": "日本語を毎日勉強しています",
+    "sentence_level": "N5",
+    "learner_name": "Phuc",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/PHUC-N4/N4_Phuc_51.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_51.wav",
+    "sentence_id": 5,
+    "sentence_text": "ありがとうございます",
+    "sentence_level": "N5",
+    "learner_name": "Phuc",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_11.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_11.wav",
+    "sentence_id": 1,
+    "sentence_text": "水を飲みます",
+    "sentence_level": "N5",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_12.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_12.wav",
+    "sentence_id": 6,
+    "sentence_text": "駅はどこですか",
+    "sentence_level": "N5",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_13.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_13.wav",
+    "sentence_id": 10,
+    "sentence_text": "東京に行きたいです",
+    "sentence_level": "N5",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_14.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_14.wav",
+    "sentence_id": 14,
+    "sentence_text": "電車が遅れているので遅刻しそうです",
+    "sentence_level": "N4",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_15.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_15.wav",
+    "sentence_id": 18,
+    "sentence_text": "最近日本語の勉強が楽しくなってきました",
+    "sentence_level": "N3",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_21.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_21.wav",
+    "sentence_id": 2,
+    "sentence_text": "日本語が好きです",
+    "sentence_level": "N5",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_22.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_22.wav",
+    "sentence_id": 7,
+    "sentence_text": "駅はあそこです",
+    "sentence_level": "N5",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_23.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_23.wav",
+    "sentence_id": 11,
+    "sentence_text": "友達と映画を見ました",
+    "sentence_level": "N5",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_24.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_24.wav",
+    "sentence_id": 15,
+    "sentence_text": "日本に来てから日本語が上手になりました",
+    "sentence_level": "N4",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_25.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_25.wav",
+    "sentence_id": 19,
+    "sentence_text": "環境問題について真剣に考える必要があります",
+    "sentence_level": "N3",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_31.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_31.wav",
+    "sentence_id": 3,
+    "sentence_text": "今日は学校に行きます",
+    "sentence_level": "N5",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_32.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_32.wav",
+    "sentence_id": 8,
+    "sentence_text": "日本語が話せますか",
+    "sentence_level": "N5",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_33.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_33.wav",
+    "sentence_id": 12,
+    "sentence_text": "毎朝コーヒーを飲みます",
+    "sentence_level": "N5",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_34.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_34.wav",
+    "sentence_id": 16,
+    "sentence_text": "もう少しゆっくり話していただけますか",
+    "sentence_level": "N4",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_35.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_35.wav",
+    "sentence_id": 20,
+    "sentence_text": "慣れるまでは難しいかもしれませんが頑張ります",
+    "sentence_level": "N3",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_41.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_41.wav",
+    "sentence_id": 4,
+    "sentence_text": "これは何ですか",
+    "sentence_level": "N5",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_42.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_42.wav",
+    "sentence_id": 9,
+    "sentence_text": "日本語が少し話せます",
+    "sentence_level": "N5",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_43.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_43.wav",
+    "sentence_id": 13,
+    "sentence_text": "日本語を毎日勉強しています",
+    "sentence_level": "N5",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_44.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_44.wav",
+    "sentence_id": 17,
+    "sentence_text": "駅までどうやって行けばいいですか",
+    "sentence_level": "N4",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N4/Quynh-N4/N4_Quỳnh_51.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_51.wav",
+    "sentence_id": 5,
+    "sentence_text": "ありがとうございます",
+    "sentence_level": "N5",
+    "learner_name": "Quỳnh",
+    "learner_jlpt": "N4"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_11.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_11.wav",
+    "sentence_id": 1,
+    "sentence_text": "水を飲みます",
+    "sentence_level": "N5",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_12.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_12.wav",
+    "sentence_id": 6,
+    "sentence_text": "駅はどこですか",
+    "sentence_level": "N5",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_13.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_13.wav",
+    "sentence_id": 10,
+    "sentence_text": "東京に行きたいです",
+    "sentence_level": "N5",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_14.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_14.wav",
+    "sentence_id": 14,
+    "sentence_text": "電車が遅れているので遅刻しそうです",
+    "sentence_level": "N4",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_15.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_15.wav",
+    "sentence_id": 18,
+    "sentence_text": "最近日本語の勉強が楽しくなってきました",
+    "sentence_level": "N3",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_21.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_21.wav",
+    "sentence_id": 2,
+    "sentence_text": "日本語が好きです",
+    "sentence_level": "N5",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_22.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_22.wav",
+    "sentence_id": 7,
+    "sentence_text": "駅はあそこです",
+    "sentence_level": "N5",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_23.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_23.wav",
+    "sentence_id": 11,
+    "sentence_text": "友達と映画を見ました",
+    "sentence_level": "N5",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_24.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_24.wav",
+    "sentence_id": 15,
+    "sentence_text": "日本に来てから日本語が上手になりました",
+    "sentence_level": "N4",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_25.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_25.wav",
+    "sentence_id": 19,
+    "sentence_text": "環境問題について真剣に考える必要があります",
+    "sentence_level": "N3",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_31.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_31.wav",
+    "sentence_id": 3,
+    "sentence_text": "今日は学校に行きます",
+    "sentence_level": "N5",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_32.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_32.wav",
+    "sentence_id": 8,
+    "sentence_text": "日本語が話せますか",
+    "sentence_level": "N5",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_33.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_33.wav",
+    "sentence_id": 12,
+    "sentence_text": "毎朝コーヒーを飲みます",
+    "sentence_level": "N5",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_34.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_34.wav",
+    "sentence_id": 16,
+    "sentence_text": "もう少しゆっくり話していただけますか",
+    "sentence_level": "N4",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_35.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_35.wav",
+    "sentence_id": 20,
+    "sentence_text": "慣れるまでは難しいかもしれませんが頑張ります",
+    "sentence_level": "N3",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_41.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_41.wav",
+    "sentence_id": 4,
+    "sentence_text": "これは何ですか",
+    "sentence_level": "N5",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_42.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_42.wav",
+    "sentence_id": 9,
+    "sentence_text": "日本語が少し話せます",
+    "sentence_level": "N5",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_43.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_43.wav",
+    "sentence_id": 13,
+    "sentence_text": "日本語を毎日勉強しています",
+    "sentence_level": "N5",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_44.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_44.wav",
+    "sentence_id": 17,
+    "sentence_text": "駅までどうやって行けばいいですか",
+    "sentence_level": "N4",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/N5-THY/N5_Thy_51.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_51.wav",
+    "sentence_id": 5,
+    "sentence_text": "ありがとうございます",
+    "sentence_level": "N5",
+    "learner_name": "Thy",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_11.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_11.wav",
+    "sentence_id": 1,
+    "sentence_text": "水を飲みます",
+    "sentence_level": "N5",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_12.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_12.wav",
+    "sentence_id": 6,
+    "sentence_text": "駅はどこですか",
+    "sentence_level": "N5",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_13.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_13.wav",
+    "sentence_id": 10,
+    "sentence_text": "東京に行きたいです",
+    "sentence_level": "N5",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_14.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_14.wav",
+    "sentence_id": 14,
+    "sentence_text": "電車が遅れているので遅刻しそうです",
+    "sentence_level": "N4",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_15.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_15.wav",
+    "sentence_id": 18,
+    "sentence_text": "最近日本語の勉強が楽しくなってきました",
+    "sentence_level": "N3",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_21.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_21.wav",
+    "sentence_id": 2,
+    "sentence_text": "日本語が好きです",
+    "sentence_level": "N5",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_22.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_22.wav",
+    "sentence_id": 7,
+    "sentence_text": "駅はあそこです",
+    "sentence_level": "N5",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_23.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_23.wav",
+    "sentence_id": 11,
+    "sentence_text": "友達と映画を見ました",
+    "sentence_level": "N5",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_24.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_24.wav",
+    "sentence_id": 15,
+    "sentence_text": "日本に来てから日本語が上手になりました",
+    "sentence_level": "N4",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_25.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_25.wav",
+    "sentence_id": 19,
+    "sentence_text": "環境問題について真剣に考える必要があります",
+    "sentence_level": "N3",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_31.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_31.wav",
+    "sentence_id": 3,
+    "sentence_text": "今日は学校に行きます",
+    "sentence_level": "N5",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_32.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_32.wav",
+    "sentence_id": 8,
+    "sentence_text": "日本語が話せますか",
+    "sentence_level": "N5",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_34.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_34.wav",
+    "sentence_id": 16,
+    "sentence_text": "もう少しゆっくり話していただけますか",
+    "sentence_level": "N4",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_35.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_35.wav",
+    "sentence_id": 20,
+    "sentence_text": "慣れるまでは難しいかもしれませんが頑張ります",
+    "sentence_level": "N3",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_41.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_41.wav",
+    "sentence_id": 4,
+    "sentence_text": "これは何ですか",
+    "sentence_level": "N5",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_42.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_42.wav",
+    "sentence_id": 9,
+    "sentence_text": "日本語が少し話せます",
+    "sentence_level": "N5",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_43.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_43.wav",
+    "sentence_id": 13,
+    "sentence_text": "日本語を毎日勉強しています",
+    "sentence_level": "N5",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_44.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_44.wav",
+    "sentence_id": 17,
+    "sentence_text": "駅までどうやって行けばいいですか",
+    "sentence_level": "N4",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Quang-N5/N5_Quang_51.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_51.wav",
+    "sentence_id": 5,
+    "sentence_text": "ありがとうございます",
+    "sentence_level": "N5",
+    "learner_name": "Quang",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_11.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_11.wav",
+    "sentence_id": 1,
+    "sentence_text": "水を飲みます",
+    "sentence_level": "N5",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_12.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_12.wav",
+    "sentence_id": 6,
+    "sentence_text": "駅はどこですか",
+    "sentence_level": "N5",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_13.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_13.wav",
+    "sentence_id": 10,
+    "sentence_text": "東京に行きたいです",
+    "sentence_level": "N5",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_14.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_14.wav",
+    "sentence_id": 14,
+    "sentence_text": "電車が遅れているので遅刻しそうです",
+    "sentence_level": "N4",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_15.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_15.wav",
+    "sentence_id": 18,
+    "sentence_text": "最近日本語の勉強が楽しくなってきました",
+    "sentence_level": "N3",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_21.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_21.wav",
+    "sentence_id": 2,
+    "sentence_text": "日本語が好きです",
+    "sentence_level": "N5",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_23.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_23.wav",
+    "sentence_id": 11,
+    "sentence_text": "友達と映画を見ました",
+    "sentence_level": "N5",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_24.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_24.wav",
+    "sentence_id": 15,
+    "sentence_text": "日本に来てから日本語が上手になりました",
+    "sentence_level": "N4",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_25.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_25.wav",
+    "sentence_id": 19,
+    "sentence_text": "環境問題について真剣に考える必要があります",
+    "sentence_level": "N3",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_31.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_31.wav",
+    "sentence_id": 3,
+    "sentence_text": "今日は学校に行きます",
+    "sentence_level": "N5",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_32.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_32.wav",
+    "sentence_id": 8,
+    "sentence_text": "日本語が話せますか",
+    "sentence_level": "N5",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_33.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_33.wav",
+    "sentence_id": 12,
+    "sentence_text": "毎朝コーヒーを飲みます",
+    "sentence_level": "N5",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_34.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_34.wav",
+    "sentence_id": 16,
+    "sentence_text": "もう少しゆっくり話していただけますか",
+    "sentence_level": "N4",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_35.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_35.wav",
+    "sentence_id": 20,
+    "sentence_text": "慣れるまでは難しいかもしれませんが頑張ります",
+    "sentence_level": "N3",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_41.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_41.wav",
+    "sentence_id": 4,
+    "sentence_text": "これは何ですか",
+    "sentence_level": "N5",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_42.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_42.wav",
+    "sentence_id": 9,
+    "sentence_text": "日本語が少し話せます",
+    "sentence_level": "N5",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_43.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_43.wav",
+    "sentence_id": 13,
+    "sentence_text": "日本語を毎日勉強しています",
+    "sentence_level": "N5",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_44.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_44.wav",
+    "sentence_id": 17,
+    "sentence_text": "駅までどうやって行けばいいですか",
+    "sentence_level": "N4",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  },
+  {
+    "learner_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/learner/N5/Trâm-N5/N5_Trâm_51.wav",
+    "native_filepath": "/Users/thaian/AI Speaking Analytics/backend/data/raw_audio/native/MÁY ĐỌC/native_51.wav",
+    "sentence_id": 5,
+    "sentence_text": "ありがとうございます",
+    "sentence_level": "N5",
+    "learner_name": "Trâm",
+    "learner_jlpt": "N5"
+  }
+]

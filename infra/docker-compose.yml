@@ -1,0 +1,133 @@
+version: "3.9"
+
+services:
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: speaking_analytics
+    ports:
+      - "5432:5432"
+
+  minio:
+    image: minio/minio
+    command: server /data --console-address ":9001"
+    environment:
+      MINIO_ROOT_USER: minio
+      MINIO_ROOT_PASSWORD: minio123
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+
+  redis:
+    image: redis:7
+    ports:
+      - "6379:6379"
+
+  backend:
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg2://postgres:postgres@db:5432/speaking_analytics
+      MINIO_ENDPOINT: minio:9000
+      MINIO_ACCESS_KEY: minio
+      MINIO_SECRET_KEY: minio123
+      MINIO_BUCKET: audio-recordings
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      - db
+      - minio
+      - redis
+    ports:
+      - "8000:8000"
+    volumes:
+      - audio_tmp:/tmp/audio_uploads
+    # Avoid --reload in Docker (can cause restart loops & extra processes)
+    command: uvicorn app.main:app --host 0.0.0.0 --port 8000
+
+  asr_worker:
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg2://postgres:postgres@db:5432/speaking_analytics
+      MINIO_ENDPOINT: minio:9000
+      MINIO_ACCESS_KEY: minio
+      MINIO_SECRET_KEY: minio123
+      MINIO_BUCKET: audio-recordings
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      - db
+      - minio
+      - redis
+    volumes:
+      - audio_tmp:/tmp/audio_uploads
+    # Run as module so /app is on sys.path (imports `app.*` work)
+    command: python -m workers.asr_worker
+
+  feature_worker:
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg2://postgres:postgres@db:5432/speaking_analytics
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      - db
+      - redis
+    volumes:
+      - audio_tmp:/tmp/audio_uploads
+    command: python -m workers.feature_worker
+
+  pitch_worker:
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg2://postgres:postgres@db:5432/speaking_analytics
+      MINIO_ENDPOINT: minio:9000
+      MINIO_ACCESS_KEY: minio
+      MINIO_SECRET_KEY: minio123
+      MINIO_BUCKET: audio-recordings
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      - db
+      - minio
+      - redis
+    volumes:
+      - audio_tmp:/tmp/audio_uploads
+    command: python -m workers.pitch_worker
+
+  scoring_worker:
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg2://postgres:postgres@db:5432/speaking_analytics
+      REDIS_URL: redis://redis:6379/0
+    depends_on:
+      - db
+      - redis
+    command: python -m workers.scoring_worker
+
+  feedback_worker:
+    build:
+      context: ..
+      dockerfile: backend/Dockerfile
+    environment:
+      DATABASE_URL: postgresql+psycopg2://postgres:postgres@db:5432/speaking_analytics
+      REDIS_URL: redis://redis:6379/0
+      OLLAMA_HOST: http://host.docker.internal:11434
+      OLLAMA_MODEL: qwen2.5:3b
+    depends_on:
+      - db
+      - redis
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    command: python -m workers.feedback_worker
+
+volumes:
+  audio_tmp:
+

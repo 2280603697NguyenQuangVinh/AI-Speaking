@@ -1,0 +1,9 @@
+{
+  "weights": {
+    "speech_rate": 30.0,
+    "pause_ratio": 20.0,
+    "pitch_range": 20.0,
+    "confidence_mean": 30.0
+  }
+}
+

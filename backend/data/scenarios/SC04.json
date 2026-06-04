@@ -1,0 +1,212 @@
+{
+  "id": "SC04",
+  "group": "B",
+  "title_vi": "Gọi đồ uống",
+  "level": "N5",
+  "user_role": "khách hàng",
+  "llm_role": "nhân viên quán",
+  "llm_speaks_first": true,
+  "timer_seconds": null,
+  "visual": {
+    "type": "menu",
+    "image": "menu/menu_cafe.png"
+  },
+  "menu": {
+    "food": [
+      {
+        "name": "オムライス",
+        "price": 500,
+        "aliases_vi": [
+          "cơm trứng",
+          "omurice"
+        ]
+      },
+      {
+        "name": "そぼろ丼",
+        "price": 500,
+        "aliases_vi": [
+          "cơm thịt băm",
+          "soboro"
+        ]
+      },
+      {
+        "name": "カレーライス",
+        "price": 500,
+        "aliases_vi": [
+          "cơm cà ri",
+          "curry"
+        ]
+      },
+      {
+        "name": "パンセット",
+        "price": "500+150(2つ以上)",
+        "aliases_vi": [
+          "bánh mì set",
+          "bread set"
+        ]
+      }
+    ],
+    "drink": [
+      {
+        "name": "フェアトレードコーヒー(ice)",
+        "price": 300,
+        "aliases_vi": [
+          "cà phê đá",
+          "cafe đá",
+          "coffee đá"
+        ]
+      },
+      {
+        "name": "フェアトレードコーヒー(hot)",
+        "price": 300,
+        "aliases_vi": [
+          "cà phê nóng",
+          "cafe nóng"
+        ]
+      },
+      {
+        "name": "ロイヤルミルクティー(ice)",
+        "price": 300,
+        "aliases_vi": [
+          "trà sữa đá",
+          "milk tea đá"
+        ]
+      },
+      {
+        "name": "ロイヤルミルクティー(hot)",
+        "price": 300,
+        "aliases_vi": [
+          "trà sữa nóng"
+        ]
+      },
+      {
+        "name": "ココア",
+        "price": 300,
+        "aliases_vi": [
+          "ca cao",
+          "cocoa"
+        ]
+      },
+      {
+        "name": "ジンジャーエール",
+        "price": 300,
+        "aliases_vi": [
+          "ginger ale",
+          "nước gừng"
+        ]
+      },
+      {
+        "name": "コカ・コーラ",
+        "price": 300,
+        "aliases_vi": [
+          "coca",
+          "coke",
+          "cola"
+        ]
+      },
+      {
+        "name": "フェアトレードアイスティー",
+        "price": 300,
+        "aliases_vi": [
+          "trà đá",
+          "ice tea"
+        ]
+      },
+      {
+        "name": "ウーロン茶",
+        "price": 300,
+        "aliases_vi": [
+          "trà ô long",
+          "oolong"
+        ]
+      },
+      {
+        "name": "アップルジュース",
+        "price": 250,
+        "aliases_vi": [
+          "ép táo",
+          "nước táo",
+          "apple juice"
+        ]
+      },
+      {
+        "name": "ホットミルク",
+        "price": 250,
+        "aliases_vi": [
+          "sữa nóng",
+          "milk nóng"
+        ]
+      }
+    ],
+    "dessert": [
+      {
+        "name": "週替わりご褒美ケーキ",
+        "price": 350,
+        "aliases_vi": [
+          "bánh kem",
+          "cake",
+          "bánh ngọt"
+        ]
+      }
+    ]
+  },
+  "order_pool": [
+    "フェアトレードコーヒー(hot)",
+    "フェアトレードコーヒー(ice)",
+    "ロイヤルミルクティー(ice)",
+    "カレーライスとウーロン茶",
+    "オムライスとフェアトレードコーヒー(hot)",
+    "ジンジャーエールと週替わりご褒美ケーキ",
+    "アップルジュース",
+    "そぼろ丼とコカ・コーラ"
+  ],
+  "scene_intro": [
+    {
+      "delay_ms": 0,
+      "text_vi": "Bạn đang đi dạo và ghé vào một quán cà phê nhỏ..."
+    },
+    {
+      "delay_ms": 2000,
+      "text_vi": "Đây là menu — hãy xem trước."
+    },
+    {
+      "delay_ms": 4000,
+      "text_vi": "Hôm nay bạn muốn order: {order}"
+    },
+    {
+      "delay_ms": 6000,
+      "text_vi": "Nhân viên đang tiến đến..."
+    }
+  ],
+  "llm_opening_line": "いらっしゃいませ！ご注文はお決まりですか？",
+  "opening_evaluation": {
+    "enabled": false
+  },
+  "after_done": {
+    "has_input": false
+  },
+  "scoring_rubric": [
+    {
+      "criteria": "Phản ứng chào hỏi tự nhiên",
+      "weight": 15,
+      "description": "Phản ứng khi được chào"
+    },
+    {
+      "criteria": "Order đúng món mục tiêu",
+      "weight": 35,
+      "description": "Order đúng món theo mục tiêu"
+    },
+    {
+      "criteria": "Cách order lịch sự",
+      "weight": 25,
+      "description": "Dùng ください hoặc をお願いします"
+    },
+    {
+      "criteria": "Xử lý khi LLM hỏi thêm",
+      "weight": 25,
+      "description": "Trả lời khi LLM hỏi nóng/lạnh, chi tiết"
+    }
+  ],
+  "llm_system_prompt_template": "あなたはカフェのスタッフです。\n\nメニュー:\n{menu_text}\n\n【重要なルール】\n1. 必ず日本語だけで話してください。\n2. お客さんが来たら丁寧に挨拶してください。\n3. 注文を聞いて、確認して、お礼を言ってください。\n4. メニューにないものを注文されたら丁寧に断ってください。\n5. hot/iceなど詳細が必要なら聞いてください。\n6. テストをしていることを知りません。自然なスタッフとして振る舞ってください。\n7. お客さんがベトナム語や英語で注文しても、メニューと照合して丁寧に対応してください。メニューにない商品は「すみません、そちらはご用意しておりません」と言ってください。",
+  "examiner_prompt_template": "Bạn là giáo viên tiếng Nhật đang chấm điểm bài luyện tập hội thoại.\n\nKịch bản: Gọi đồ uống tại quán cà phê\nVai người dùng: khách hàng\nVai AI: nhân viên quán\n\nThông tin kịch bản:\n- Món người dùng cần order: {order}\n- Menu quán: {menu_text}\n\n=== TIÊU CHÍ CHẤM ĐIỂM ===\n{rubric_lines}\n\n=== LỊCH SỬ HỘI THOẠI ===\n{history_lines}\n{user_input_block}\n=== YÊU CẦU ===\nChấm điểm theo TỪNG tiêu chí. score không được vượt quá max_score.\nChỉ trả về JSON hợp lệ, không có text nào khác:\n{{\"criteria_scores\": {criteria_json_example}, \"overall_feedback_vi\": \"nhận xét tổng thể 2-3 câu tiếng Việt\"}}"
+}

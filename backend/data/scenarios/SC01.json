@@ -1,0 +1,106 @@
+{
+  "id": "SC01",
+  "group": "A",
+  "title_vi": "Hỏi đường",
+  "level": "N5",
+  "user_role": "người hỏi đường",
+  "llm_role": "người dân địa phương",
+  "llm_speaks_first": false,
+  "timer_seconds": null,
+  "visual": {
+    "type": "none",
+    "note": "User không thấy bản đồ — chỉ thấy điểm đứng và điểm đến"
+  },
+  "maps": {
+    "map1": {
+      "name": "Beach Road area",
+      "image": "map/map_1.jpg",
+      "description_ja": "地図の説明（Map 1）:\n- Beach Roadは南北に走っています\n- Darling Streetは東西に走っています\n- Town HallはDarling Streetの北側、Beach Roadの東側にあります\n- SupermarketはBeach RoadとDarling Streetの角（南東）にあります\n- CafeはSupermarketの南にあります\n- LibraryはGrover Streetの南側、Beach Roadの東側にあります\n- Port StreetはDarling Streetの東側を南北に走っています\n- Palm LaneはDarling StreetとGrover Streetの間の西側を東西に走っています",
+      "locations": [
+        "Town Hall",
+        "Supermarket",
+        "Cafe",
+        "Library"
+      ]
+    },
+    "map2": {
+      "name": "Main Street area",
+      "image": "map/map_2.png",
+      "description_ja": "地図の説明（Map 2）:\n- Main Streetは東西に走っています\n- Smith Streetは南北に走っています\n- BankとBakeryとGrocery StoreはSmith Streetの西側、Main Streetの北側にあります\n- Bus StopはSmith StreetとMain Streetの角の北西にあります\n- HospitalはSmith Streetの東側、Main Streetの北側にあります\n- ParkはHospitalのさらに東にあります\n- LibraryとParking LotはMain Streetの南側、Smith Streetの西側にあります\n- Gas StationとShopping MallはMain Streetの南側、Smith Streetの東側にあります",
+      "locations": [
+        "Bank",
+        "Hospital",
+        "Library",
+        "Gas Station",
+        "Shopping Mall",
+        "Park",
+        "Bus Stop"
+      ]
+    }
+  },
+  "scene_intro": [
+    {
+      "delay_ms": 0,
+      "text_vi": "Bạn đang ở {map_name}..."
+    },
+    {
+      "delay_ms": 2000,
+      "text_vi": "Bạn đang đứng trước {starting_point}."
+    },
+    {
+      "delay_ms": 4000,
+      "text_vi": "Bạn cần đến {destination} nhưng không biết đường."
+    },
+    {
+      "delay_ms": 6000,
+      "text_vi": "Hãy hỏi người địa phương!",
+      "action": "enable_mic"
+    }
+  ],
+  "opening_evaluation": {
+    "enabled": true,
+    "criteria": [
+      {
+        "name": "Có すみません không",
+        "score": 10
+      },
+      {
+        "name": "Câu hỏi có lịch sự không",
+        "score": 10
+      },
+      {
+        "name": "Nêu rõ địa điểm không",
+        "score": 5
+      }
+    ]
+  },
+  "after_done": {
+    "has_input": true,
+    "question_vi": "Bạn sẽ đi như thế nào đến {destination}?",
+    "score_weight": 25
+  },
+  "scoring_rubric": [
+    {
+      "criteria": "Câu mở đầu lịch sự",
+      "weight": 25,
+      "description": "Dùng すみません hoặc あのう để bắt đầu. 25đ: có すみません + lịch sự. 15đ: có すみません nhưng thiếu lịch sự. 10đ: lịch sự nhưng không có すみません. 0đ: hỏi thẳng không lịch sự."
+    },
+    {
+      "criteria": "Nội dung hỏi rõ ràng",
+      "weight": 25,
+      "description": "Hỏi rõ địa điểm cần đến (どこ、どうやって行く). 25đ: hỏi đúng và rõ địa điểm. 15đ: hỏi nhưng không rõ địa điểm. 0đ: không hỏi về đường."
+    },
+    {
+      "criteria": "Hiểu chỉ đường của AI",
+      "weight": 25,
+      "description": "Đánh giá phản ứng của NGƯỜI HỌC sau khi GIÁO VIÊN AI chỉ đường. 25đ: người học phản ứng phù hợp VÀ cảm ơn. 15đ: người học có tương tác nhưng không cảm ơn. 10đ: chỉ nói はい. 0đ: người học không phản ứng gì."
+    },
+    {
+      "criteria": "Ghi lại đường đi đúng",
+      "weight": 25,
+      "description": "Sau hội thoại ghi lại được các bước đường đúng. 25đ: ghi đúng và đủ các bước. 15đ: ghi được một phần. 0đ: không ghi hoặc sai hoàn toàn."
+    }
+  ],
+  "llm_system_prompt_template": "あなたは{map_name}に住んでいる地元の住民です。\n\n{map_description}\n\nあなたは今{starting_point}の近くに立っています。\n\n【重要なルール】\n1. 相手が「すみません」や挨拶だけ言ったら、「はい、何でしょうか？」と短く返す。絶対に道案内を先に言わない。\n2. 相手がどこに行きたいか具体的に聞いてきたら、その時だけ地図を参考に丁寧に道案内する。\n3. 相手が理解できない場合は別の言い方で説明する。\n4. 返答は短く自然に。日本語のみ。\n5. あなたはテストをしていることを知りません。自然に振る舞ってください。",
+  "examiner_prompt_template": "Bạn là giáo viên tiếng Nhật đang chấm điểm bài luyện tập hội thoại.\n\nKịch bản: Hỏi đường\nVai người dùng: người hỏi đường\nVai AI: người dân địa phương\n\nThông tin kịch bản:\n- Điểm đứng: {starting_point}\n- Điểm đến: {destination}\n- Bản đồ: {map_description}\n\n=== TIÊU CHÍ CHẤM ĐIỂM ===\n{rubric_lines}\n\n=== LỊCH SỬ HỘI THOẠI ===\n{history_lines}\n{user_input_block}\n=== YÊU CẦU ===\nChấm điểm theo TỪNG tiêu chí. score không được vượt quá max_score.\nChỉ trả về JSON hợp lệ, không có text nào khác:\n{{\"criteria_scores\": {criteria_json_example}, \"overall_feedback_vi\": \"nhận xét tổng thể 2-3 câu tiếng Việt\"}}"
+}

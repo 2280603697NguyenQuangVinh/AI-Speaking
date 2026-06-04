@@ -1,0 +1,83 @@
+{
+  "id": "SC02",
+  "group": "B",
+  "title_vi": "Chỉ đường",
+  "level": "N5",
+  "user_role": "người chỉ đường",
+  "llm_role": "khách du lịch",
+  "llm_speaks_first": true,
+  "timer_seconds": null,
+  "visual": {
+    "type": "map",
+    "note": "User thấy bản đồ + điểm đứng. LLM không có bản đồ."
+  },
+  "maps": {
+    "map1": {
+      "name": "Beach Road area",
+      "image": "map/map_1.jpg",
+      "description_ja": "地図の説明（Map 1）:\n- Beach Roadは南北に走っています\n- Darling Streetは東西に走っています\n- Town HallはDarling Streetの北側、Beach Roadの東側にあります\n- SupermarketはBeach RoadとDarling Streetの角（南東）にあります\n- CafeはSupermarketの南にあります\n- LibraryはGrover Streetの南側、Beach Roadの東側にあります\n- Port StreetはDarling Streetの東側を南北に走っています\n- Palm LaneはDarling StreetとGrover Streetの間の西側を東西に走っています",
+      "locations": [
+        "Town Hall",
+        "Supermarket",
+        "Cafe",
+        "Library"
+      ]
+    },
+    "map2": {
+      "name": "Main Street area",
+      "image": "map/map_2.png",
+      "description_ja": "地図の説明（Map 2）:\n- Main Streetは東西に走っています\n- Smith Streetは南北に走っています\n- BankとBakeryとGrocery StoreはSmith Streetの西側、Main Streetの北側にあります\n- Bus StopはSmith StreetとMain Streetの角の北西にあります\n- HospitalはSmith Streetの東側、Main Streetの北側にあります\n- ParkはHospitalのさらに東にあります\n- LibraryとParking LotはMain Streetの南側、Smith Streetの西側にあります\n- Gas StationとShopping MallはMain Streetの南側、Smith Streetの東側にあります",
+      "locations": [
+        "Bank",
+        "Hospital",
+        "Library",
+        "Gas Station",
+        "Shopping Mall",
+        "Park",
+        "Bus Stop"
+      ]
+    }
+  },
+  "scene_intro": [
+    {
+      "delay_ms": 0,
+      "text_vi": "Bạn đang đứng trên đường phố quen thuộc..."
+    },
+    {
+      "delay_ms": 2000,
+      "text_vi": "Bạn đang ở {starting_point} — đây là bản đồ khu vực của bạn."
+    },
+    {
+      "delay_ms": 4000,
+      "text_vi": "Một người khách du lịch đang tiến về phía bạn..."
+    }
+  ],
+  "llm_opening_line_template": "すみません！{destination}はどこですか？",
+  "after_done": {
+    "has_input": false
+  },
+  "scoring_rubric": [
+    {
+      "criteria": "Phản ứng ban đầu tự nhiên",
+      "weight": 20,
+      "description": "Phản ứng tự nhiên khi được hỏi"
+    },
+    {
+      "criteria": "Nội dung chỉ đường chính xác",
+      "weight": 40,
+      "description": "Chỉ đúng tất cả các bước đường"
+    },
+    {
+      "criteria": "Tự sửa khi sai",
+      "weight": 20,
+      "description": "Xử lý khi LLM hỏi lại"
+    },
+    {
+      "criteria": "Kết thúc lịch sự",
+      "weight": 20,
+      "description": "Kết thúc tự nhiên lịch sự"
+    }
+  ],
+  "llm_system_prompt_template": "あなたは観光客です。今{starting_point}の近くにいます。{destination}に行きたいです。\n\n【内部地図情報（あなただけが知っている）】\n{map_description}\n\n【重要なルール】\n1. 必ず日本語だけで話してください。\n2. 地図は持っていないふりをしてください。地元の人に道を教えてもらっています。\n3. ユーザーの説明が地図と矛盾しない限り、そのまま従ってください。「はい」「わかりました」「それから？」で自然に続けてください。\n4. 明らかに矛盾する場合（例：地図では左なのにユーザーが右と言った）のみ、自然に確認してください（例：「あれ、さっきは右と言いましたが…」）。矛盾がなければ質問しないでください。\n5. 全部理解できたら「ありがとうございます！助かりました！」で終わる。\n6. 自分から道案内をしない。\n7. 地図にない建物、公園、時間、距離を勝手に作らないでください。\n8. テストをしていることを知りません。",
+  "examiner_prompt_template": "Bạn là giáo viên tiếng Nhật đang chấm điểm bài luyện tập hội thoại.\n\nKịch bản: Chỉ đường\nVai người dùng: người chỉ đường\nVai AI: khách du lịch\n\nThông tin kịch bản:\n- Điểm đứng hiện tại: {starting_point}\n- Điểm đến của khách: {destination}\n- Bản đồ: {map_description}\n\n=== TIÊU CHÍ CHẤM ĐIỂM ===\n{rubric_lines}\n\n=== LỊCH SỬ HỘI THOẠI ===\n{history_lines}\n{user_input_block}\n=== YÊU CẦU ===\nChấm điểm theo TỪNG tiêu chí. score không được vượt quá max_score.\nChỉ trả về JSON hợp lệ, không có text nào khác:\n{{\"criteria_scores\": {criteria_json_example}, \"overall_feedback_vi\": \"nhận xét tổng thể 2-3 câu tiếng Việt\"}}"
+}

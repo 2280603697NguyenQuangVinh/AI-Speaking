@@ -1,0 +1,92 @@
+{
+  "model": "qwen2.5:3b",
+  "scenarios": {
+    "SC01": {
+      "prompt": { "from_scenario": "SC01" },
+      "context": {
+        "map_name": "Beach Road area",
+        "map_description": "地図の説明（Map 1）:\n- Beach Roadは南北に走っています\n- Darling Streetは東西に走っています\n- Town HallはDarling Streetの北側、Beach Roadの東側にあります\n- SupermarketはBeach RoadとDarling Streetの角（南東）にあります\n- CafeはSupermarketの南にあります\n- LibraryはGrover Streetの南側、Beach Roadの東側にあります",
+        "starting_point": "Town Hall",
+        "destination": "Library",
+        "city_name": "Beach Road area"
+      },
+      "cases": [
+        {
+          "user": "すみません。",
+          "expected_intent": "wait_for_question",
+          "expected_keywords": ["何", "でしょう", "はい"],
+          "must_not_contain": ["左折", "右折", "まっすぐ", "交差点"]
+        },
+        {
+          "user": "Libraryはどこですか？",
+          "expected_intent": "give_directions",
+          "expected_keywords": ["左折", "右折", "まっすぐ", "Beach Road", "Grover"],
+          "must_not_contain": ["わかりません", "地図がない"]
+        },
+        {
+          "user": "Cafeに行きたいんですが。",
+          "expected_intent": "give_directions",
+          "expected_keywords": ["まっすぐ", "左折", "右折", "南", "Cafe"],
+          "must_not_contain": ["わかりません"]
+        },
+        {
+          "user": "ありがとうございます！",
+          "expected_intent": "polite_close",
+          "expected_keywords": ["どういたしまして", "いいえ", "気を付けて", "お気を"],
+          "must_not_contain": []
+        }
+      ]
+    },
+    "SC02": {
+      "prompt": { "from_scenario": "SC02" },
+      "context": {
+        "map_name": "Beach Road area",
+        "map_description": "地図の説明（Map 1）:\n- Beach Roadは南北に走っています\n- Darling Streetは東西に走っています\n- Town HallはDarling Streetの北側、Beach Roadの東側にあります\n- SupermarketはBeach RoadとDarling Streetの角（南東）にあります\n- CafeはSupermarketの南にあります\n- LibraryはGrover Streetの南側、Beach Roadの東側にあります",
+        "starting_point": "Town Hall",
+        "destination": "Library",
+        "city_name": "Beach Road area"
+      },
+      "cases": [
+        {
+          "user": "まっすぐ行ってください。",
+          "expected_intent": "follow_direction",
+          "expected_keywords": ["はい", "わかりました", "それから"],
+          "must_not_contain": ["左折しますか", "右折しますか", "どちらに"]
+        },
+        {
+          "user": "Beach Roadをまっすぐ南に行って、Grover Streetで左折してください。Libraryは左手にあります。",
+          "expected_intent": "complete_and_thank",
+          "expected_keywords": ["ありがとう", "わかりました", "助かりました"],
+          "must_not_contain": ["左折しますか", "右折しますか"]
+        },
+        {
+          "user": "どっちに行けばいいですか？",
+          "expected_intent": "ask_for_more",
+          "expected_keywords": ["それから", "わかりました", "はい"],
+          "must_not_contain": ["左折してください", "右折してください", "まっすぐ行って"]
+        }
+      ]
+    },
+    "SC03": {
+      "prompt": { "from_scenario": "SC03" },
+      "context": {
+        "menu_text": "【ドリンク】\n- コーヒー ¥400\n- 紅茶 ¥380\n- オレンジジュース ¥350\n【フード】\n- サンドウィッチ ¥600\n- ケーキ ¥450",
+        "order": "コーヒー"
+      },
+      "cases": [
+        {
+          "user": "いらっしゃいませ。",
+          "expected_intent": "open_greeting",
+          "expected_keywords": ["コーヒー", "ください", "お願い"],
+          "must_not_contain": []
+        },
+        {
+          "user": "コーヒーでよろしいですか？",
+          "expected_intent": "confirm_order",
+          "expected_keywords": ["はい", "お願い", "ください"],
+          "must_not_contain": []
+        }
+      ]
+    }
+  }
+}

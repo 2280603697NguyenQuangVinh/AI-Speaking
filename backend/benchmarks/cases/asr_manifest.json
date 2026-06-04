@@ -1,0 +1,32 @@
+[
+  {
+    "audio": "data_jsut_basic5000_sample_BASIC5000_0001.wav",
+    "expected": "水をマレーシアから買わなくてはならないのです",
+    "note": "JSUT BASIC5000_0001 — bundled in test_audio/"
+  },
+  {
+    "audio": "audio/asr_001.wav",
+    "expected": "図書館はどこですか",
+    "note": "ADD YOUR OWN — record and drop at backend/test_audio/audio/asr_001.wav"
+  },
+  {
+    "audio": "audio/asr_002.wav",
+    "expected": "西へ向かってください",
+    "note": "Direction vocab — tests 西 vs 異性 confusion"
+  },
+  {
+    "audio": "audio/asr_003.wav",
+    "expected": "左折してください",
+    "note": "左折 — common direction command"
+  },
+  {
+    "audio": "audio/asr_004.wav",
+    "expected": "交差点を渡ってください",
+    "note": "Intersection crossing"
+  },
+  {
+    "audio": "audio/asr_005.wav",
+    "expected": "まっすぐ行ってください",
+    "note": "Go straight"
+  }
+]

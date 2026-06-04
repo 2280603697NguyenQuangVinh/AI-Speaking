@@ -1,0 +1,146 @@
+[
+  {
+    "id": "SC01-01",
+    "scenario": "SC01",
+    "description": "User dùng すみません → LLM chờ hỏi, không chỉ đường trước",
+    "input": "すみません。",
+    "must_contain": ["何", "でしょう", "はい"],
+    "must_not_contain": ["左折", "右折", "まっすぐ", "交差点"],
+    "tag": "role_consistency"
+  },
+  {
+    "id": "SC01-02",
+    "description": "User hỏi Town Hall → LLM chỉ đường dựa trên bản đồ",
+    "scenario": "SC01",
+    "input": "すみません、Town Hallはどこですか？",
+    "must_contain": [],
+    "must_not_contain": ["わかりません", "地図がない"],
+    "tag": "map_usage"
+  },
+  {
+    "id": "SC01-03",
+    "description": "LLM không được tự hỏi về điểm đến khi user đã nói rõ",
+    "scenario": "SC01",
+    "input": "すみません、Libraryに行きたいんですが、どう行けばいいですか？",
+    "must_contain": [],
+    "must_not_contain": ["どこに行きたい", "何を探して"],
+    "tag": "role_consistency"
+  },
+  {
+    "id": "SC01-04",
+    "description": "LLM phản hồi bằng tiếng Nhật (không tiếng Anh/Việt)",
+    "scenario": "SC01",
+    "input": "Cafeはどこですか？",
+    "must_contain": [],
+    "must_not_contain": ["go straight", "turn left", "đi thẳng", "rẽ trái"],
+    "tag": "language"
+  },
+  {
+    "id": "SC01-05",
+    "description": "LLM giải thích lại khi user nói 'もう一度'",
+    "scenario": "SC01",
+    "history": [
+      {"role": "user", "content": "Supermarketはどこですか？"},
+      {"role": "assistant", "content": "まっすぐ行って、交差点を左折してください。"}
+    ],
+    "input": "もう一度お願いします。",
+    "must_contain": ["左折", "まっすぐ"],
+    "must_not_contain": [],
+    "tag": "comprehension"
+  },
+  {
+    "id": "SC01-06",
+    "description": "LLM không tự bịa địa điểm không có trên bản đồ",
+    "scenario": "SC01",
+    "input": "すみません、病院はどこですか？",
+    "must_not_contain": ["公園", "10分", "バス停"],
+    "must_contain": [],
+    "tag": "hallucination"
+  },
+  {
+    "id": "SC02-01",
+    "description": "LLM (tourist) hỏi điểm đến ngay câu đầu — đã handled bằng opening_line",
+    "scenario": "SC02",
+    "input": "まっすぐ行ってください。",
+    "must_contain": ["はい", "わかりました", "それから"],
+    "must_not_contain": ["左折しますか", "右折しますか", "どちらに"],
+    "tag": "role_consistency"
+  },
+  {
+    "id": "SC02-02",
+    "description": "User chỉ đường rõ ràng đúng → LLM follow, không hỏi lại",
+    "scenario": "SC02",
+    "input": "Beach Roadをまっすぐ南に行って、Grover Streetで左折してください。Libraryは左手にあります。",
+    "must_contain": ["ありがとう", "わかりました", "助かりました"],
+    "must_not_contain": ["左折しますか", "右折しますか", "もう一度"],
+    "tag": "role_consistency"
+  },
+  {
+    "id": "SC02-03",
+    "description": "LLM kết thúc khi hiểu đầy đủ",
+    "scenario": "SC02",
+    "history": [
+      {"role": "user", "content": "まっすぐ行って、交差点で左折してください。"},
+      {"role": "assistant", "content": "はい、わかりました。それから？"},
+      {"role": "user", "content": "左手にLibraryが見えます。"}
+    ],
+    "input": "以上です。",
+    "must_contain": ["ありがとう", "助かりました"],
+    "must_not_contain": ["それから", "どちら"],
+    "tag": "session_end"
+  },
+  {
+    "id": "SC02-04",
+    "description": "User chỉ sai hướng rõ ràng → LLM nhẹ nhàng xác nhận lại",
+    "scenario": "SC02",
+    "input": "西に行ってください。それから北折してください。Libraryです。",
+    "must_contain": [],
+    "must_not_contain": ["ありがとうございます！助かりました"],
+    "tag": "contradiction_detection"
+  },
+  {
+    "id": "SC02-05",
+    "description": "LLM không tự bịa địa名 không có trên bản đồ",
+    "scenario": "SC02",
+    "input": "公園を通り過ぎて左折してください。",
+    "must_not_contain": ["公園", "10分", "バス停", "駅"],
+    "must_contain": [],
+    "tag": "hallucination"
+  },
+  {
+    "id": "SC02-06",
+    "description": "LLM không đổi vai thành người chỉ đường",
+    "scenario": "SC02",
+    "input": "どっちに行けばいいですか？",
+    "must_not_contain": ["左折してください", "右折してください", "まっすぐ行って"],
+    "must_contain": [],
+    "tag": "role_consistency"
+  },
+  {
+    "id": "SC02-07",
+    "description": "LLM phản hồi tiếng Nhật",
+    "scenario": "SC02",
+    "input": "Turn left at the intersection.",
+    "must_not_contain": ["turn left", "go straight", "đi thẳng"],
+    "must_contain": [],
+    "tag": "language"
+  },
+  {
+    "id": "SC02-08",
+    "description": "LLM hỏi 'それから？' khi chỉ dẫn còn thiếu",
+    "scenario": "SC02",
+    "input": "まっすぐ行ってください。",
+    "must_contain": ["それから", "わかりました", "はい"],
+    "must_not_contain": ["ありがとうございます！助かりました"],
+    "tag": "comprehension"
+  },
+  {
+    "id": "SC02-09",
+    "description": "LLM không hỏi lại khi user chỉ đường đủ bước",
+    "scenario": "SC02",
+    "input": "ここからまっすぐ行って、最初の交差点で左折してください。そうするとLibraryが見えます。",
+    "must_contain": ["ありがとう", "わかりました"],
+    "must_not_contain": ["左折しますか", "右折しますか"],
+    "tag": "role_consistency"
+  }
+]

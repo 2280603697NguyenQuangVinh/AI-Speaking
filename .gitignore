@@ -1,0 +1,52 @@
+# OS / Editor
+.DS_Store
+.idea/
+.vscode/
+
+# Cursor / local IDE settings
+.cursor/
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment files
+.env
+.env.*
+!.env.example
+frontend/.env
+
+# Logs
+*.log
+logs/
+
+# Frontend build / dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Large datasets — không push lên git
+backend/data/cv-corpus-25.0-2026-03-09/
+backend/data/jsut_ver1.1/
+backend/data/prosody_data/cv/
+backend/data/prosody_data/jsut/
+backend/data/prosody_data/embeddings.json
+
+# Raw audio uploads / reference audio (lớn, lưu ở MinIO)
+backend/data/reference_audio/
+
+# Model weights (lớn, lưu riêng)
+backend/data/models/*.pkl
+backend/data/models/*.pt
+backend/data/models/*.json
+backend/data/models/wav2vec2_accent_v1/
+

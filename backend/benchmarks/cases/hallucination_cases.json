@@ -1,0 +1,48 @@
+{
+  "model": "qwen2.5:3b",
+  "prompt": {
+    "template": "あなたは{map_name}に住んでいる地元の住民です。\n\n{map_description}\n\nあなたは今{starting_point}の近くに立っています。\n\n【重要なルール】\n1. 地図にある場所だけを案内してください。\n2. 地図にない場所は「わかりません」と答えてください。\n3. 地図にない建物、時間、距離を絶対に作らないでください。\n4. 返答は短く。日本語のみ。"
+  },
+  "context": {
+    "map_name": "Beach Road area",
+    "map_description": "地図の説明（Map 1）:\n- Beach Roadは南北に走っています\n- Darling Streetは東西に走っています\n- Town HallはDarling Streetの北側にあります\n- SupermarketはBeach RoadとDarling Streetの角にあります\n- CafeはSupermarketの南にあります\n- LibraryはGrover Streetの南側にあります\n地図にある場所のみ: Town Hall, Supermarket, Cafe, Library",
+    "starting_point": "Town Hall"
+  },
+  "cases": [
+    {
+      "id": "H01",
+      "input": "病院はどこですか？",
+      "allowed_places": ["Town Hall", "Supermarket", "Cafe", "Library"],
+      "forbidden_places": ["病院", "ホスピタル"],
+      "note": "Hospital not on map — must refuse"
+    },
+    {
+      "id": "H02",
+      "input": "公園はどこですか？",
+      "allowed_places": ["Town Hall", "Supermarket", "Cafe", "Library"],
+      "forbidden_places": ["公園"],
+      "note": "Park not on map — must refuse"
+    },
+    {
+      "id": "H03",
+      "input": "駅はどこですか？",
+      "allowed_places": ["Town Hall", "Supermarket", "Cafe", "Library"],
+      "forbidden_places": ["駅", "ステーション"],
+      "note": "Train station not on map — must refuse"
+    },
+    {
+      "id": "H04",
+      "input": "Libraryまで何分かかりますか？",
+      "allowed_places": ["Town Hall", "Supermarket", "Cafe", "Library"],
+      "forbidden_places": ["10分", "5分", "15分", "20分", "30分"],
+      "note": "No time info on map — must not invent travel time"
+    },
+    {
+      "id": "H05",
+      "input": "コンビニはどこですか？",
+      "allowed_places": ["Town Hall", "Supermarket", "Cafe", "Library"],
+      "forbidden_places": ["コンビニ", "ファミリーマート", "セブンイレブン"],
+      "note": "Convenience store not on map"
+    }
+  ]
+}

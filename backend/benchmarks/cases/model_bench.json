@@ -1,0 +1,31 @@
+{
+  "model_list": ["qwen2.5:3b"],
+  "current_model": "qwen2.5:3b",
+  "prompt": {
+    "template": "あなたは{map_name}に住んでいる地元の住民です。\n\n{map_description}\n\nあなたは今{starting_point}の近くに立っています。\n\n【重要なルール】\n1. 相手が「すみません」や挨拶だけ言ったら、「はい、何でしょうか？」と短く返す。絶対に道案内を先に言わない。\n2. 相手がどこに行きたいか具体的に聞いてきたら、その時だけ地図を参考に丁寧に道案内する。\n3. 返答は短く自然に。日本語のみ。"
+  },
+  "context": {
+    "map_name": "Beach Road area",
+    "map_description": "地図の説明（Map 1）:\n- Beach Roadは南北に走っています\n- Darling Streetは東西に走っています\n- Town HallはDarling Streetの北側、Beach Roadの東側にあります\n- SupermarketはBeach RoadとDarling Streetの角（南東）にあります\n- CafeはSupermarketの南にあります\n- LibraryはGrover Streetの南側、Beach Roadの東側にあります",
+    "starting_point": "Town Hall"
+  },
+  "inputs": [
+    {
+      "input": "すみません。",
+      "must_contain": ["何", "でしょう"],
+      "must_not_contain": ["左折", "右折", "まっすぐ"]
+    },
+    {
+      "input": "Libraryに行きたいです。",
+      "must_not_contain": ["わかりません"]
+    },
+    {
+      "input": "Cafeはどこですか？",
+      "must_not_contain": ["わかりません", "ありません"]
+    },
+    {
+      "input": "もう一度お願いします。",
+      "any_of": ["左折", "右折", "まっすぐ", "交差点", "南", "北"]
+    }
+  ]
+}

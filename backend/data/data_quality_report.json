@@ -1,0 +1,139 @@
+{
+  "run_at": "2026-05-27T05:43:58.936108+00:00",
+  "source": "kanjium/kanjidb.sqlite union(edict,jukugo,compverbs)",
+  "total_rows_read": 677,
+  "total_inserted": 677,
+  "total_skipped_no_accent": 0,
+  "total_skipped_validation_fail": 0,
+  "total_duplicates": 0,
+  "total_needs_review": 0,
+  "by_jlpt": {
+    "N5": 275,
+    "N4": 402
+  },
+  "by_source": {
+    "edict": 336,
+    "jukugo": 337,
+    "compverbs": 4
+  },
+  "by_accent_type": {
+    "heiban": 312,
+    "atamadaka": 142,
+    "nakadaka": 158,
+    "odaka": 65
+  },
+  "sample_inserted": [
+    {
+      "surface_form": "一",
+      "reading_kana": "ひとつ",
+      "jlpt_level": "N5",
+      "accent_type": "nakadaka",
+      "drop_position": 2,
+      "hl_pattern": "L-H-L",
+      "mora_count": 3,
+      "source": "edict",
+      "needs_review": false
+    },
+    {
+      "surface_form": "一人",
+      "reading_kana": "ひとり",
+      "jlpt_level": "N5",
+      "accent_type": "nakadaka",
+      "drop_position": 2,
+      "hl_pattern": "L-H-L",
+      "mora_count": 3,
+      "source": "jukugo",
+      "needs_review": false
+    },
+    {
+      "surface_form": "一度",
+      "reading_kana": "いちど",
+      "jlpt_level": "N4",
+      "accent_type": "odaka",
+      "drop_position": 3,
+      "hl_pattern": "L-H-H-(L)",
+      "mora_count": 3,
+      "source": "jukugo",
+      "needs_review": false
+    },
+    {
+      "surface_form": "一日",
+      "reading_kana": "いちにち",
+      "jlpt_level": "N5",
+      "accent_type": "odaka",
+      "drop_position": 4,
+      "hl_pattern": "L-H-H-H-(L)",
+      "mora_count": 4,
+      "source": "jukugo",
+      "needs_review": false
+    },
+    {
+      "surface_form": "一日",
+      "reading_kana": "ついたち",
+      "jlpt_level": "N5",
+      "accent_type": "odaka",
+      "drop_position": 4,
+      "hl_pattern": "L-H-H-H-(L)",
+      "mora_count": 4,
+      "source": "jukugo",
+      "needs_review": false
+    },
+    {
+      "surface_form": "一昨年",
+      "reading_kana": "おととし",
+      "jlpt_level": "N5",
+      "accent_type": "nakadaka",
+      "drop_position": 2,
+      "hl_pattern": "L-H-L-L",
+      "mora_count": 4,
+      "source": "jukugo",
+      "needs_review": false
+    },
+    {
+      "surface_form": "一生懸命",
+      "reading_kana": "いっしょうけんめい",
+      "jlpt_level": "N4",
+      "accent_type": "nakadaka",
+      "drop_position": 5,
+      "hl_pattern": "L-H-H-H-H-L-L-L",
+      "mora_count": 8,
+      "source": "jukugo",
+      "needs_review": false
+    },
+    {
+      "surface_form": "一緒",
+      "reading_kana": "いっしょ",
+      "jlpt_level": "N5",
+      "accent_type": "heiban",
+      "drop_position": 0,
+      "hl_pattern": "L-H-H",
+      "mora_count": 3,
+      "source": "jukugo",
+      "needs_review": false
+    },
+    {
+      "surface_form": "丁寧",
+      "reading_kana": "ていねい",
+      "jlpt_level": "N4",
+      "accent_type": "atamadaka",
+      "drop_position": 1,
+      "hl_pattern": "H-L-L-L",
+      "mora_count": 4,
+      "source": "jukugo",
+      "needs_review": false
+    },
+    {
+      "surface_form": "七",
+      "reading_kana": "なな",
+      "jlpt_level": "N5",
+      "accent_type": "atamadaka",
+      "drop_position": 1,
+      "hl_pattern": "H-L",
+      "mora_count": 2,
+      "source": "edict",
+      "needs_review": false
+    }
+  ],
+  "sample_skipped": [],
+  "total_updated_existing": 0
+}
